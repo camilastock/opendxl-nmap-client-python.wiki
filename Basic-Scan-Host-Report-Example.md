@@ -28,7 +28,7 @@ The majority of the sample code is shown below:
                 MessageUtils.dict_to_json(resp_dict, pretty_print=True))
 
 
-Once a connection is established to the DXL fabric, a class _dxlnmapclient.client.DXLNmapClient_ instance is created which will be used to invoke remote commands on the DXL Nmap Service.
+Once a connection is established to the DXL fabric, a class _dxlnmapclient.client.DXLNmapClient_ instance is created which will be used to invoke remote commands on the OpenDXL Nmap Service.
 
 Next, the function _dxlnmapclient.client.DXLNmapClient.scan_report_ method is invoked with the target to be scanned and report it.
 
